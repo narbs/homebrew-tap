@@ -1,8 +1,8 @@
 class NarbsPtui < Formula
   desc "PTUI"
   homepage "https://github.com/narbs/ptui"
-  url "https://github.com/narbs/ptui/archive/refs/tags/v2.7.8.tar.gz"
-  sha256 "20ef00f19006676aa29ac83cb7cb4ee56136e82dc52ec1cfc3634e884082daeb"
+  url "https://github.com/narbs/ptui/archive/refs/tags/v2.7.9.tar.gz"
+  sha256 "4888dbe4b7065b8b563fefe44b0b6842d68639455d7d65af644c453f7d1db409"
   license "MIT"
 
   depends_on "cmake" => :build
