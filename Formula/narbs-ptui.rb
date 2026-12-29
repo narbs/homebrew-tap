@@ -9,23 +9,23 @@ class NarbsPtui < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/narbs/ptui/releases/download/v2.9.0/ptui-2.9.0-mac-arm64.tar.gz"
-      sha256 "1a2c6d0d332efe088aacc1c2b0a309f728fb19e3a63de8253e3c4b1afbd17ff9"
+      url "https://github.com/narbs/ptui/releases/download/v2.9.1/ptui-2.9.1-mac-arm64.tar.gz"
+      sha256 "60bd577e4558b971395f85727e7a4d359210a81b329277a78353bea90944398a"
     end
     on_intel do
-      url "https://github.com/narbs/ptui/releases/download/v2.9.0/ptui-2.9.0-mac-x86_64.tar.gz"
-      sha256 "eebbc7625a41e307353aa5ed08f942362f3d0db26fada63f8db68261cc1a8c20"
+      url "https://github.com/narbs/ptui/releases/download/v2.9.1/ptui-2.9.1-mac-x86_64.tar.gz"
+      sha256 "823a377113826e2a701a6177256d012d25c8cfc1eb35ec33f47909d70b267c11"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/narbs/ptui/releases/download/v2.9.0/ptui-2.9.0-aarch64.tar.gz"
-      sha256 "63a8717c33c6b88931f398b319d961c9feca29e00a211b8bb7ec8901cd597390"
+      url "https://github.com/narbs/ptui/releases/download/v2.9.1/ptui-2.9.1-aarch64.tar.gz"
+      sha256 "e161f7c27a2ff59ca11f3875f59608c9909a64f6735f6520f2952ab6f6999744"
     end
     on_intel do
-      url "https://github.com/narbs/ptui/releases/download/v2.9.0/ptui-2.9.0-x86_64.tar.gz"
-      sha256 "d56b7499ef6642de9e4a01d869e92806248747a3ef715ffbf306a58eea32a9fb"
+      url "https://github.com/narbs/ptui/releases/download/v2.9.1/ptui-2.9.1-x86_64.tar.gz"
+      sha256 "ce26af18bb8a9ed86d0d3322f170cca4bc96b3b7500437a3cf31bfa8c10556d6"
     end
   end
 
